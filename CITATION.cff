@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Propelinear Subgroup Codes: code, data and verification scripts"
+version: 1.0.0
+type: software
+abstract: >-
+  Code, data and verification scripts accompanying the paper
+  "Propelinear Subgroup Codes: A Generalization of Constant-Dimension
+  Subspace Codes" by I. Bailera, D. Crnković and A. Švob. The repository
+  contains the codeword lists of the codes reported in the paper (for the
+  two largest lifted families, the data from which they are rebuilt), a
+  verification script independent of the generation code, and the code
+  used to generate candidate codewords, to compute the exact values by
+  exhaustive enumeration, to build the lifted families of the product
+  construction and to analyse the structure of the codes.
+# Code in code/ is released under the MIT License (LICENSE) and data in
+# cliques/ under CC BY 4.0 (LICENSE-DATA). Zenodo reads a single license
+# string here, so only the code license is given.
+license: MIT
+authors:
+  - given-names: Ivan
+    family-names: Bailera
+    affiliation: "Centro Universitario de la Defensa AGM, Zaragoza, Spain; IUMA, Universidad de Zaragoza, Spain"
+    orcid: "https://orcid.org/0000-0001-6772-4802"
+  - given-names: Dean
+    family-names: Crnković
+    affiliation: "Faculty of Mathematics, University of Rijeka, Croatia"
+    orcid: "https://orcid.org/0000-0002-3299-7859"
+  - given-names: Andrea
+    family-names: Švob
+    affiliation: "Faculty of Mathematics, University of Rijeka, Croatia"
+    orcid: "https://orcid.org/0000-0001-6558-5167"
+keywords:
+  - propelinear codes
+  - subspace codes
+  - constant-dimension codes
+  - packing problems
+  - integer linear programming
+repository-code: "https://github.com/Bailera/propelinear-subgroup-codes"
+# Later: once the paper is published, add a preferred-citation block for it.
